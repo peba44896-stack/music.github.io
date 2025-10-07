@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Music Player — Dynamic Background</title>
+  <link rel="stylesheet" href="music.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Background overlay (blur) -->
+    <div id="bg-overlay"></div>
+
+    <!-- Player card -->
+    <main class="player">
+      <div class="left">
+        <div id="cover-wrapper">
+          <img id="cover" src="assets/cover1.jpg" alt="cover">
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="meta">
+          <h2 id="title">Title</h2>
+          <p id="artist">Artist</p>
+        </div>
+
+        <div class="controls">
+          <button id="prev" title="Previous">⏮</button>
+          <button id="play" title="Play">▶️</button>
+          <button id="next" title="Next">⏭</button>
+        </div>
+
+        <div class="progress-wrap">
+          <span id="current-time">0:00</span>
+          <div id="progress-container">
+            <div id="progress"></div>
+          </div>
+          <span id="duration">0:00</span>
+        </div>
+
+        <div class="extras">
+          <label class="vol">
+            🔊
+            <input id="volume" type="range" min="0" max="1" step="0.01" value="0.9">
+          </label>
+
+          <button id="shuffle" title="Shuffle">🔀</button>
+          <button id="repeat" title="Repeat">🔁</button>
+        </div>
+
+        <div class="playlist" id="playlist"></div>
+      </div>
+    </main>
+  </div>
+
+  <audio id="audio"></audio>
+
+  <footer>
+    <p>สร้างโดย นายธราดล สาขา</p>
+  </footer>
+
+  <script src="music.js"></script>
+</body>
+</html>
